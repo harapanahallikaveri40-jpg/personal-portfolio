@@ -1,0 +1,1 @@
+Replace this file with your actual resume PDF, then update the Download CV link in index.html to point to your PDF.
